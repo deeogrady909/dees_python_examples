@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+{% block content %}
+  <a href="{{ url_for('main.new_post') }}">New Post</a>
+  {% for post in posts %}
+    <h2>{{ post.title }}</h2>
+    <p>{{ post.content }}</p>
+    <hr>
+  {% endfor %}
+{% endblock %}

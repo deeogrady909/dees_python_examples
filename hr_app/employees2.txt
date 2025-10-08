@@ -1,0 +1,11 @@
+{'ID': '34543', 'name': 'joe', 'age': 23, 'Department': 'Programming', 'Programming Languages': ['c', 'java']}
+{'ID': '23434', 'name': 'jim', 'age': 34, 'Department': 'Programming', 'Programming Languages': ['jave', 'c']}
+{'ID': '423', 'name': 'jill', 'age': 34, 'Department': 'Programming', 'Programming Languages': ['php'], 'Team': 'Claims'}
+{'ID': '342', 'name': 'Harry', 'age': 23, 'Department': 'Management', 'Managed Departments': ['Admin']}
+{'ID': '234234', 'name': 'Mary', 'age': 32, 'Department': 'Management', 'Managed Departments': ['Programming', 'Marketing']}
+{'ID': '234', 'name': 'Davey', 'age': 32, 'Department': 'Marketing', 'Region': 'Spain'}
+{'ID': '2345', 'name': 'Pim', 'age': 34, 'Department': 'Programming', 'Programming Languages': ['c']}
+{'ID': '23455', 'name': 'Jerry', 'age': 45, 'Department': 'Programming', 'Programming Languages': ['c++', 'php'], 'Team': 'Customer First'}
+{'ID': '345', 'name': 'harold', 'age': 34, 'Department': 'Programming', 'Programming Languages': ['c', 'java'], 'Team': 'Trades'}
+{'ID': '23434', 'name': 'Dee', 'age': 26, 'Department': 'Programming', 'Programming Languages': ['c', 'php', 'java', 'ruby', 'python', 'perl']}
+{'ID': None, 'name': 'Jerry', 'age': 45, 'Department': 'Programming', 'Programming Languages': ['c']}

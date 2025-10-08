@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><title>Flask Blog</title></head>
+<body>
+  <h1>Flask Blog</h1>
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <ul>{% for msg in messages %}<li>{{ msg }}</li>{% endfor %}</ul>
+    {% endif %}
+  {% endwith %}
+  {% block content %}{% endblock %}
+</body>
+</html>

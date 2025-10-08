@@ -1,0 +1,74 @@
+Skip to content
+This website works best using cookies which are currently disabled.Cookie policy  Allow cookies
+Mobile United Kingdom Change |Not Logged In  (Login/Register)
+JobServe has been providing job services to job seekers and recruiters since 1993.
+Contact JobServe: 
++44 (0)1621 817335
+Home Job SeekersEmployersAdvertisersResources
+Job Search
+ 
+ 
+Apply
+Test Automation Engineer - Linux/UNIX - Shell/Perl Scripting - Financial Services
+London - £45k - £60k per annum, Benefits: Attractive benefits and bonus
+Facebook   Google+   Twitter   LinkedIn
+ 
+Permanent
+Posted: Thursday, 3 July 2014
+ 
+ 
+ Cornwallis Elt Ltd
+Test Automation Engineer – Linux/UNIX – Shell/Perl Scripting – Test Cases – Manual – Automated – Functional – Non Functional – QA 
+
+A leading Financial Services organisation at the forefront of financial technology are currently seeking an experienced Test Automation Engineer to join their growing team on a permanent basis in London. The successful applicant will be an experienced Automation Engineer with significant skills of Test Automation to work with Agile Test Teams to enhance and develop a Real Time data delivery application on desktop and mobile application. The data will be available in both streaming and snapshot mode. 
+
+Candidates will have a focus on Test Automation, responsible for producing automated test solutions for both functional and non-functional testing, and will work with the development team, product manager and other related QA teams
+
+Key requirements:
+Developing test strategy
+Providing full support through the complete Test lifecycle – good understanding of development
+Understanding all forms of functional and non-functional testing
+Creating test plans, creating test cases, both manual and automated
+Running test cases
+Test coverage and status reporting
+Experienced in implementing automation testing for Linux/UNIX based applications
+Must be experienced in using Scripting language – eg TCL/TK, Shell Scripts, Perl, etc.
+Some development experience
+This role does NOT require previous Financial Services experience however it would be advantageous. Applicants coming from an eCommerce, Consultancy, Digital or Media background with previous Agile Continuous Integration experience would be sufficient.
+Cornwallis Elt is an Employment Agency and has been listed 3 times in The Sunday Times Virgin Fast Track 100 of the UK`s fastest growing private companies, as well as in the Recruitment International Top 250, Top 50 in IT and the Recruiter Fast 50.
+LocationLondon, UK
+IndustryIT
+Start DateASAP
+Rate£45k - £60k per annum, Benefits: Attractive benefits and bonus
+Employment AgencyCornwallis Elt Ltd 
+ContactJonti Salisbury 
+Web Linkhttp://www.cornwalliselt.com
+ReferenceJS BHJOB6067_7262
+Posted Date03/07/2014 16:36:12
+Permalinkhttp://www.jobserve.com/DWOWX
+Apply
+We strongly recommend that you should never provide your bank account details to an advertiser during the job application process. Should you receive a request of this nature please contact support giving the advertiser's name and job reference.
+Send me jobs like this
+Send me this job
+Tell a friend
+Other jobs like this
+Linux Engineer. Linux & Scripting Guru. London
+London
+£Excellent + Bonus + Bens
+DevOps Engineer, Linux, Infrastructure Engineer, Java, C, Software Engineer, Unix
+Basingstoke, Berkshire
+£58k + benefits
+UNIX Engineer - Linux Engineer - Hosting - Cloud - Redhat/Solaris
+Reading, Berkshire, Oxfordshire
+£55k + benefits
+Mobile Test Automation Engineer (iOS & Android)
+London
+£45k - £50k per annum, Benefits: generous benefits package
+Senior Linux Engineer, DevOps Engineer, Linux Application Engineer - Online/Digital Entertainment!
+London
+£55k - £65k + bonus & Benefits
+See more
+ 
+ 
+
+By accessing any further pages of this website you agree to be bound by our Terms and Conditions  of use. JobServe is a registered trademark of JobServe Ltd. Part of the Aspire Media Group. Copyright © 2014 JobServe Ltd. All rights reserved. Privacy Policy Help/Contact us

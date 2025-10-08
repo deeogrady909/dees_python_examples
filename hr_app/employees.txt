@@ -1,0 +1,20 @@
+AA12345,Dee,102,Programming
+AA98645,Joe,321,Marketing
+DF345,Bill,56,Programming
+124123214,Carol,23,Programming
+34636,Jill,45,Programming,['java']
+45435,harry,34,Programming,['java']
+sfds,Bob,56,Management
+gdgdf,pop,34,Programming,['c++']
+jgjmg,amy,25,Programming,['c++']
+affssdfs,hill,67,Programming,['c#']
+356546,gary,45,Programming
+568678,Jack,34,Programming
+432234,billy,45,Programming
+234234,Mary,29,Programming,['java', 'c']
+345345,Brian,78,Programming,['php', 'c', 'c++', 'java']
+345453,gill,34,Programming,['java', 'c++', 'php']
+32424,jimbo,67,Programming,['c++', 'c', 'php', 'java'],Payments
+12321,Julie,23,Programming,['jave', 'c++']
+2343,mary,45,Programming,['java', 'php'],['java', 'php']
+4234,Jilly,45,Programming,['java', 'javascript'],programmer
